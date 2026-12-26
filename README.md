@@ -1,4 +1,4 @@
-# plant-watering-system
+# Plant Watering System Java
 Java program that reads soil moisture and temperature and waters a plant when it gets too dry.
 
 ## How it works
